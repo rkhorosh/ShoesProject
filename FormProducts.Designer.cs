@@ -30,6 +30,7 @@
         {
             DataGridViewCellStyle dataGridViewCellStyle1 = new DataGridViewCellStyle();
             panelTop = new Panel();
+            btnOrders = new Button();
             lblUserName = new Label();
             btnLogout = new Button();
             dgvProducts = new DataGridView();
@@ -39,6 +40,7 @@
             // 
             // panelTop
             // 
+            panelTop.Controls.Add(btnOrders);
             panelTop.Controls.Add(lblUserName);
             panelTop.Controls.Add(btnLogout);
             panelTop.Dock = DockStyle.Top;
@@ -47,6 +49,20 @@
             panelTop.Padding = new Padding(0, 0, 0, 10);
             panelTop.Size = new Size(964, 40);
             panelTop.TabIndex = 0;
+            // 
+            // btnOrders
+            // 
+            btnOrders.BackColor = Color.MediumSpringGreen;
+            btnOrders.Dock = DockStyle.Right;
+            btnOrders.FlatAppearance.BorderSize = 0;
+            btnOrders.FlatStyle = FlatStyle.Flat;
+            btnOrders.Location = new Point(619, 0);
+            btnOrders.Name = "btnOrders";
+            btnOrders.Size = new Size(150, 30);
+            btnOrders.TabIndex = 7;
+            btnOrders.Text = "Список заказов";
+            btnOrders.UseVisualStyleBackColor = false;
+            btnOrders.Click += BtnOrders_Click;
             // 
             // lblUserName
             // 
@@ -127,5 +143,6 @@
         private DataGridView dgvProducts;
         private Label lblUserName;
         private Button btnLogout;
+        private Button btnOrders;
     }
 }

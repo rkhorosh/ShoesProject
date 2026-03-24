@@ -38,6 +38,8 @@ namespace ShoesProject
 
             lblUserName.Text = IsGuest ? "Гость" : CurrentUser.FullName;
 
+            btnOrders.Visible = !IsGuest;
+
             LoadProducts();
         }
 
@@ -152,6 +154,12 @@ namespace ShoesProject
         protected override void OnFormClosing(FormClosingEventArgs e)
         {
             base.OnFormClosing(e);
+        }
+
+        private void BtnOrders_Click(object sender, EventArgs e)
+        {
+            FormOrders form = new FormOrders(CurrentUser);
+            form.ShowDialog();
         }
     }
 }
